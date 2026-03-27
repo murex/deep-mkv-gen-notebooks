@@ -1,0 +1,9 @@
+-e ../deep-mkv-gen[geomloss]
+matplotlib
+pillow
+requests
+torchvision
+transformers
+imageio
+gdown
+jupyter
